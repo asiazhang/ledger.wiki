@@ -1,1 +1,3 @@
-Welcome to the ledger wiki!
+# Ledger Wiki
+
+- [快捷键永久失效复盘：从 DOM 嗅探到弹层注册表](快捷键永久失效复盘-弹层注册表)（2026-12）
